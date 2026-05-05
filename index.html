@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraLink - Premium Creator Hub</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-mesh">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="container">
+        <!-- Profile Section -->
+        <header class="profile-section">
+            <div class="avatar-container">
+                <img id="avatar-img" src="" alt="Profile Avatar" class="avatar">
+                <div class="avatar-glow"></div>
+            </div>
+            <h1 id="profile-name" class="name"></h1>
+            <h2 id="profile-title" class="title"></h2>
+            <p id="profile-bio" class="bio"></p>
+        </header>
+
+        <!-- Social Icons -->
+        <section class="social-section" id="social-container">
+            <!-- Injected by JS -->
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section" id="newsletter-container">
+            <div class="glass-card newsletter-card">
+                <h3 id="newsletter-title"></h3>
+                <p id="newsletter-desc"></p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Enter your email..." required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Links Section -->
+        <section class="links-section" id="links-container">
+            <!-- Injected by JS -->
+        </section>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with <a href="#" class="footer-link">AuraLink</a></p>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
